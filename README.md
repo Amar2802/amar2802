@@ -1,189 +1,400 @@
-# Hi 👋, I'm Amar Nath Yadav
+<h1 align="center">Hi 👋, I'm Amar Nath Yadav</h1>
 
-### AI / Python Developer | GenAI & LLM Applications | Full Stack Development
+<h3 align="center">
+Full Stack Developer | UI/UX Designer | Cloud & DevOps Enthusiast
+</h3>
 
-🎓 **B.Tech Computer Science & Engineering (2023–2027)**
-🤖 Building **AI-powered applications with Python & LLM APIs**
-🌐 Developing full-stack applications using **React, Node.js & MongoDB**
-📍 India
+<p align="center">
+Building full-stack applications, designing intuitive user experiences, and exploring AI-powered solutions.
+</p>
+
+<p align="center">
+  <a href="https://amarnath-yadav.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/amarnath28/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:amar2822@outlook.com">
+    <img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white"/>
+  </a>
+  <a href="https://github.com/Amar2802">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a B.Tech CSE student passionate about building **AI-powered applications and real-world software products**.
+I'm a final-year **B.Tech Computer Science & Engineering student (2023–2027)** from India, passionate about Full Stack Development and UI/UX Design.
 
-* 🔭 Currently building **AI + Full Stack applications**
-* 🤖 Working with **LLM APIs, Generative AI and NLP**
-* 🧠 Exploring **RAG, embeddings, vector databases and AI agents**
-* 🌐 Comfortable working across the **Python and MERN stack**
-* 🚀 Interested in turning AI concepts into **usable products**
-* 🎯 Seeking opportunities as an **AI / Python Developer Intern**
+I enjoy taking products from an initial design concept through frontend development, backend architecture, database integration, and deployment.
 
-I enjoy building practical projects where AI features are integrated into complete applications rather than remaining as standalone experiments.
+- 🔭 Currently building **ClgJone and SkillNexa**
+- 💻 Working primarily with **MERN Stack and Firebase**
+- 🎨 Designing responsive interfaces and interactive prototypes using **Figma**
+- ⚙️ Working with **REST APIs, authentication and real-time communication**
+- ☁️ Exploring **AWS, Docker, Kubernetes and CI/CD pipelines**
+- 🤖 Integrating **Generative AI and LLM APIs** into web applications
+- 🌱 Improving my knowledge of **System Design, DSA and TypeScript**
+- 🎯 Open to **Full Stack Developer and UI/UX Designer opportunities**
+- 📍 Based in India
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 🤖 AI / Machine Learning
-
-* LLM API Integration
-* Generative AI
-* Prompt Engineering
-* Response Parsing
-* NLP
-* scikit-learn
-* RAG *(Learning)*
-* Embeddings & Vector Databases *(Learning)*
-* AI Agents *(Learning)*
-
-### 🐍 Python
-
-* Python 3
-* NumPy
-* Pandas
-* REST API Integration
-* Scripting
-* virtualenv
-
 ### 💻 Programming Languages
 
-* Python
-* JavaScript (ES6+)
-* C
-* C++
-* HTML5
-* CSS3
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,python,c,cpp,html,css" />
+</p>
 
-### 🌐 Web Development
+### 🌐 Frontend Development
 
-* React.js
-* Node.js
-* Express.js
-* REST APIs
-* JWT Authentication
-* Context API
-* Bootstrap
+<p>
+  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,bootstrap" />
+</p>
+
+- React.js & React Router
+- JavaScript (ES6+) & TypeScript
+- Context API & State Management
+- Tailwind CSS & Bootstrap
+- Framer Motion
+- Responsive Web Design
+- Component-Based Architecture
+- API Integration
+
+### ⚙️ Backend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,firebase" />
+</p>
+
+- Node.js & Express.js
+- RESTful API Development
+- FastAPI
+- Socket.IO & Real-Time Communication
+- JWT Authentication
+- Google OAuth 2.0
+- Firebase Authentication
+- Role-Based Access Control (RBAC)
+- API Validation & Error Handling
+- MVC Architecture
 
 ### 🗄️ Databases
 
-* MongoDB
-* MongoDB Atlas
-* Mongoose
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,firebase" />
+</p>
 
-### ⚙️ Tools & Deployment
+- MongoDB & MongoDB Atlas
+- Mongoose ODM
+- PostgreSQL
+- Firebase Cloud Firestore
+- Firebase Realtime Database
+- Database Schema Design
 
-* Git & GitHub
-* Postman
-* VS Code
-* Docker *(Learning)*
-* Vercel
-* Render
+### 🎨 UI/UX Design
+
+<p>
+  <img src="https://skillicons.dev/icons?i=figma" />
+</p>
+
+- Figma & Canva
+- Wireframing & Prototyping
+- User Flows
+- Design Systems
+- Responsive Layouts
+- Typography & Color Theory
+- Interactive Components
+- Micro-interactions & Animations
+- Glassmorphism & Neumorphism
+- Light and Dark Theme Design
+
+### ☁️ Cloud & DevOps
+
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,nginx,githubactions,linux,vercel" />
+</p>
+
+- Docker & Docker Compose
+- Kubernetes
+- GitHub Actions
+- CI/CD Pipelines
+- Nginx Reverse Proxy
+- AWS EC2 & EFS
+- Containerization
+- Horizontal Pod Autoscaling
+- Vercel & Render
+
+### 🤖 Artificial Intelligence & Python
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,fastapi,sklearn" />
+</p>
+
+- Generative AI
+- LLM API Integration
+- Prompt Engineering
+- Natural Language Processing
+- NumPy & Pandas
+- Scikit-learn
+- AI Chatbot Development
+- Structured AI Response Handling
+
+Currently exploring:
+
+- Retrieval-Augmented Generation (RAG)
+- Vector Databases
+- Embeddings & Semantic Search
+- AI Agents
+
+### 🔧 Development Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,pnpm,windows,linux" />
+</p>
 
 ---
 
-# 🚀 Featured Projects
+## 🚀 Featured Projects
 
-## 🧠 SkillNexa — AI Interview Preparation Platform
+### 🎓 ClgJone — Student Community Platform
 
-**Python · LLM API · React.js · Node.js · MongoDB**
+**React.js · Node.js · Express.js · Firebase · Socket.IO · Generative AI**
 
-A full-stack AI-powered interview preparation platform designed to help students practice and improve their interview performance.
+A unified student ecosystem designed to simplify college life through communication, accommodation discovery, community engagement, and AI-powered assistance.
 
-### ✨ Key Features
+#### Key Features
 
-* 🤖 AI-powered answer evaluation using an LLM API
-* 📊 Generates scores and targeted improvement suggestions
-* 🧠 Prompt templates for structured and consistent AI responses
-* 📝 Mock tests covering multiple interview topics
-* 💻 Coding rounds with an in-browser code editor
-* 🔐 JWT authentication
-* 🔑 Google Authentication
-* 📈 Progress tracking and personalized dashboard
-* 📚 Question bank covering DSA, Aptitude, Core CS and HR
-* 🔖 Bookmark questions and review mistakes
-* 🚀 Deployed using Vercel and Render
+- 🏠 Roommate, Room & Hostel Discovery
+- 💬 Real-Time Personal and Community Chat
+- 🤖 Flux AI — AI-powered Student Assistant
+- 🔐 Firebase Authentication & Google Sign-In
+- 👤 Student Profiles and Verification
+- 📅 College Events and Communities
+- 🔔 Real-Time Notifications
+- 📚 Academic and Career Resources
+- 📱 Responsive User Interface
 
-🔗 **Live Demo:** www.Skillnexa.me
+Currently working on improving chat performance, authentication persistence, and integration between web and mobile platforms.
 
 ---
 
-## 🤖 College FAQ Chatbot
+### 🧠 SkillNexa — AI Interview Preparation Platform
 
-**Python · Rule-Based NLP**
+**React.js · Node.js · Express.js · MongoDB · Python · LLM APIs**
 
-An automated Q&A assistant designed to handle common student queries.
+An AI-powered interview preparation platform that helps students practice technical interviews, strengthen problem-solving skills, and track their progress.
 
-### ✨ Key Features
+#### Key Features
 
-* 🎯 Handles admission and course-related questions
-* 🧠 Intent matching using a curated knowledge base
-* 🔤 Keyword normalization
-* 🔄 Fallback handling for unknown queries
-* ⚡ Automated responses to frequently asked questions
+- 🤖 AI-Powered Answer Evaluation
+- 💻 In-Browser Coding Environment
+- 🧩 Data Structures & Algorithms Practice
+- 📝 Mock Tests and Interview Assessments
+- 📊 Personalized Performance Dashboard
+- 📈 Progress Tracking and Analytics
+- 🔖 Bookmarked Questions
+- 📚 DSA, Aptitude, Core CS and HR Preparation
+- 🔐 JWT & Google Authentication
+- 🎨 Interactive and Responsive UI
+
+**[🌐 Live Demo](https://skillnexa-five.vercel.app/)**
 
 ---
 
-## 🛒 E-Commerce Platform
+### ☁️ Cloud-Native Task Manager
+
+**React.js · Node.js · MongoDB · Docker · Kubernetes · Nginx**
+
+A full-stack task management application built to explore containerization, automated deployment, and scalable application infrastructure.
+
+#### Key Features
+
+- 📋 Task Management and CRUD Operations
+- 🐳 Docker Containerization
+- ⚙️ Multi-Container Docker Compose Setup
+- ☸️ Kubernetes Deployment
+- 📈 Horizontal Pod Autoscaling
+- 🔄 GitHub Actions CI/CD Pipeline
+- 🌐 Nginx Reverse Proxy
+- 📦 Automated Docker Image Publishing
+
+**[💻 GitHub Repository](https://github.com/Amar2802/Cloud-Task-Manager)**
+
+---
+
+### 📄 AI Document Assistant
+
+**Python · FastAPI · Node.js · Express.js · MongoDB**
+
+An AI-powered document processing application exploring semantic search and intelligent information retrieval.
+
+#### Project Focus
+
+- 📂 PDF Document Upload
+- 🔐 User Authentication
+- 📑 Document Processing
+- 🧠 Text Embeddings
+- 🔍 Semantic Search
+- ⚙️ Python-Based AI Microservice
+- 🔗 REST API Integration
+- 📚 Retrieval-Augmented Generation
+
+**[💻 GitHub Repository](https://github.com/Amar2802/AI-Document-Assistant)**
+
+---
+
+### 🛒 E-Commerce Platform
 
 **React.js · Node.js · Express.js · MongoDB**
 
-A full-stack e-commerce application focused on digital services.
+A full-stack e-commerce application focused on digital services and product management.
 
-### ✨ Key Features
+#### Key Features
 
-* 🔐 User authentication
-* 📦 Product listing
-* 👨‍💼 Role-based admin panel
-* 🔧 CRUD operations through REST APIs
-* 🗄️ MongoDB database integration
-* 💳 Payment integration *(Planned)*
+- 🔐 User Authentication
+- 📦 Product Listing
+- 👨‍💼 Role-Based Admin Dashboard
+- 🔧 CRUD Operations
+- 🔗 REST API Integration
+- 🗄️ MongoDB Database Integration
+- 📱 Responsive Design
 
 ---
 
-# 💼 Experience
+## 🎨 My UI/UX Design Approach
+
+I believe good design makes applications easier to understand, navigate, and use.
+
+My design process focuses on:
+
+- Understanding user requirements and pain points
+- Creating intuitive navigation and user flows
+- Building wireframes and interactive prototypes
+- Maintaining consistent typography and color palettes
+- Designing reusable components
+- Creating responsive layouts across devices
+- Using animations to communicate interactions
+- Handling loading, empty, and error states
+- Balancing visual appeal, accessibility, and performance
+
+I enjoy translating Figma designs into functional React applications.
+
+---
+
+## 💼 Experience
 
 ### Web Development Intern — Codec Technologies
 
-Gained practical experience in web development and working with real-world application development workflows.
+Gained practical experience in web application development and software development workflows.
 
 ---
 
-# 🏆 Achievement
+## 🏆 Achievements
 
-### 🥈 2nd Rank — College Ideathon
+### 🥈 Second Place — College Ideathon
 
 **Greater Noida College**
 
-Pitched a technology-driven solution to a real-world problem as part of a team.
+Collaborated with a team to develop and present a technology-driven solution addressing a real-world problem.
 
 ---
 
-# 🎯 Areas of Interest
+## 📚 Currently Learning
 
-* Generative AI & LLM Applications
-* AI Agents
-* AI Chatbots
-* Retrieval-Augmented Generation (RAG)
-* Applied Machine Learning
-* Python Development
-* Full Stack Development
+- Advanced TypeScript
+- Data Structures & Algorithms
+- System Design
+- Scalable Backend Architecture
+- Microservices Architecture
+- Cloud Infrastructure
+- Kubernetes & DevOps
+- Advanced UI/UX Design
+- Retrieval-Augmented Generation (RAG)
+- AI Agents
 
 ---
 
-# 🤝 Connect With Me
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Amar2802&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amar2802&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Amar2802&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 📈 Contribution Activity
+
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Amar2802&theme=tokyo-night&hide_border=true&area=true)](https://github.com/Amar2802)
+
+---
+
+## 🎯 Areas of Interest
+
+- Full Stack Development
+- UI/UX Design
+- Frontend Engineering
+- Backend Engineering
+- Software Architecture
+- Cloud Computing
+- DevOps & Automation
+- Generative AI
+- Real-Time Applications
+- Product Development
+- Open Source Contributions
+
+---
+
+## 🤝 Connect With Me
+
+I'm open to internships, full-time opportunities, collaborative projects, and interesting technical discussions.
+
+<p align="left">
+  <a href="mailto:amar2822@outlook.com">
+    <img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/amarnath28/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/Amar2802">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://amarnath-yadav.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+  </a>
+</p>
 
 📧 **Email:** [amar2822@outlook.com](mailto:amar2822@outlook.com)
 
-💼 **LinkedIn:** [linkedin.com/in/amarnath28](https://linkedin.com/in/amarnath28)
+💼 **LinkedIn:** [linkedin.com/in/amarnath28](https://www.linkedin.com/in/amarnath28/)
 
-💻 **GitHub:** [github.com/amar2802](https://github.com/amar2802)
+💻 **GitHub:** [github.com/Amar2802](https://github.com/Amar2802)
 
-🌐 **Portfolio:** [amarnath-yadav.vercel.app](https://amarnath-yadav.vercel.app/)
+🌐 **Portfolio:** [amarnath-yadav.vercel.app](https://amarnath-portfolio-eight.vercel.app/)
 
 ---
 
-# ⚡ Fun Fact
+## ⚡ Beyond Coding
 
-I love building real-world projects, Learning and exploring AI technologies, and watching cricket. 🏏🚀
+When I'm away from my keyboard, you'll probably find me watching cricket, exploring new design trends, or experimenting with emerging technologies. 🏏
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Amar2802&label=Profile%20Views&color=6366f1&style=for-the-badge" />
+</p>
+
+<h3 align="center">Design. Develop. Deploy. Improve.</h3>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
